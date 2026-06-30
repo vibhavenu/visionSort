@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+
+# VS Code
+.vscode/
+
+# Python cache
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Uploaded images
+backend/uploads/
+
+# Prediction outputs
+frontend/static/outputs/
+
+# YOLO generated files
+runs/
+
+
+# Dataset (optional if too large)
+dataset/
