@@ -6,7 +6,7 @@ from pymongo import MongoClient
 from datetime import datetime
 
 client = MongoClient(
-    "mongodb+srv://visionsort:PASS3@visionsort.maezbeh.mongodb.net/?retryWrites=true&w=majority&appName=VisionSort"
+    "mongodb+srv:/"
 )
 
 db = client["VisionSortDB"]
